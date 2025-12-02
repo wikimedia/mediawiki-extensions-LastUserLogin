@@ -143,12 +143,22 @@ $specialPageAliases['tr'] = [
 	'LastUserLogin' => [ 'SonKullanıcıOturumAçma' ],
 ];
 
-/** Simplified Chinese (中文（简体）‎) */
-$specialPageAliases['zh-hans'] = [
-	'LastUserLogin' => [ '最后登录' ],
+/** Chinese (中文) */
+$specialPageAliases['zh'] = [
+	'LastUserLogin' => [ 'LastUserLogin' ],
 ];
 
-/** Traditional Chinese (中文（繁體）‎) */
+/** Simplified Chinese (中文（简体）) */
+$specialPageAliases['zh-hans'] = [
+	'LastUserLogin' => [ '最后用户登录', '最后登录' ],
+];
+
+/** Traditional Chinese (中文（繁體）) */
 $specialPageAliases['zh-hant'] = [
+	'LastUserLogin' => [ '最後使用者登入' ],
+];
+
+/** Chinese (Hong Kong) (中文（香港）) */
+$specialPageAliases['zh-hk'] = [
 	'LastUserLogin' => [ '最後用戶登入' ],
 ];
